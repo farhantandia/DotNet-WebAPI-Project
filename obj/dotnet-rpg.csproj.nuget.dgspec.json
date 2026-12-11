@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\GitHub\\dotnet-rpg\\dotnet-rpg.csproj": {}
+    "D:\\GitHub\\DotNet-WebAPI-Project\\dotnet-rpg.csproj": {}
   },
   "projects": {
-    "D:\\GitHub\\dotnet-rpg\\dotnet-rpg.csproj": {
+    "D:\\GitHub\\DotNet-WebAPI-Project\\dotnet-rpg.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\GitHub\\dotnet-rpg\\dotnet-rpg.csproj",
+        "projectUniqueName": "D:\\GitHub\\DotNet-WebAPI-Project\\dotnet-rpg.csproj",
         "projectName": "dotnet-rpg",
-        "projectPath": "D:\\GitHub\\dotnet-rpg\\dotnet-rpg.csproj",
-        "packagesPath": "C:\\Users\\Farhan_Tandia\\.nuget\\packages\\",
-        "outputPath": "D:\\GitHub\\dotnet-rpg\\obj\\",
+        "projectPath": "D:\\GitHub\\DotNet-WebAPI-Project\\dotnet-rpg.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\GitHub\\DotNet-WebAPI-Project\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Farhan_Tandia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -94,7 +94,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.403\\RuntimeIdentifierGraph.json"
         }
       }
     }
